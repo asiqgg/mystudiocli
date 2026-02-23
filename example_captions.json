@@ -1,0 +1,19 @@
+{
+  "captions": [
+    {
+      "start": 0,
+      "end": 3,
+      "text": "Welcome to my video!"
+    },
+    {
+      "start": 3,
+      "end": 6,
+      "text": "This is the second caption"
+    },
+    {
+      "start": 6,
+      "end": 9,
+      "text": "Thanks for watching!"
+    }
+  ]
+}
